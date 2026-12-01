@@ -92,9 +92,7 @@
   border: 1.5px solid var(--sky);
   border-radius: 50%;
   color: var(--sky);
-  transition:
-    color var(--speed) var(--ease),
-    border-color var(--speed) var(--ease),
+  transition: color var(--speed) var(--ease), border-color var(--speed) var(--ease),
     background-color var(--speed) var(--ease);
 }
 
@@ -135,9 +133,7 @@
   height: 2px;
   border-radius: 2px;
   background-color: var(--signal);
-  transition:
-    transform var(--speed) var(--ease),
-    opacity var(--speed) var(--ease);
+  transition: transform var(--speed) var(--ease), opacity var(--speed) var(--ease);
 }
 
 .dropdown {
@@ -180,9 +176,7 @@
   font-size: var(--text-sm);
   font-weight: 500;
   color: var(--ink);
-  transition:
-    background-color var(--speed) var(--ease),
-    color var(--speed) var(--ease);
+  transition: background-color var(--speed) var(--ease), color var(--speed) var(--ease);
 }
 
 .dropdown__item:hover {
@@ -295,9 +289,7 @@
   border: 1.5px solid var(--sky);
   border-radius: var(--radius-pill);
   color: var(--signal);
-  transition:
-    border-color var(--speed) var(--ease),
-    background-color var(--speed) var(--ease);
+  transition: border-color var(--speed) var(--ease), background-color var(--speed) var(--ease);
 }
 
 .profile__trigger:hover,
@@ -606,21 +598,15 @@
     outline-offset: 2px;
   }
 
-  .navbar__toggle-input:checked
-    ~ .navbar__toggle
-    .navbar__toggle-bar:nth-child(1) {
+  .navbar__toggle-input:checked ~ .navbar__toggle .navbar__toggle-bar:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
   }
 
-  .navbar__toggle-input:checked
-    ~ .navbar__toggle
-    .navbar__toggle-bar:nth-child(2) {
+  .navbar__toggle-input:checked ~ .navbar__toggle .navbar__toggle-bar:nth-child(2) {
     opacity: 0;
   }
 
-  .navbar__toggle-input:checked
-    ~ .navbar__toggle
-    .navbar__toggle-bar:nth-child(3) {
+  .navbar__toggle-input:checked ~ .navbar__toggle .navbar__toggle-bar:nth-child(3) {
     transform: translateY(-7px) rotate(-45deg);
   }
 
@@ -644,10 +630,7 @@
     max-height: 0;
     overflow: hidden;
     visibility: hidden;
-    transition:
-      max-height 0.35s var(--ease),
-      visibility 0.35s,
-      padding 0.35s var(--ease);
+    transition: max-height 0.35s var(--ease), visibility 0.35s, padding 0.35s var(--ease);
   }
 
   .navbar__toggle-input:checked ~ .navbar__menu {

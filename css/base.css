@@ -42,25 +42,15 @@
   --danger-line: light-dark(#f2c4c4, rgba(255, 143, 143, 0.3));
   --muted-tint: light-dark(#eef2f5, rgba(255, 255, 255, 0.06));
 
-  --stage: linear-gradient(
-    160deg,
-    light-dark(#d4efff, #b5def3) 0%,
-    light-dark(#f4fcfe, #dcecf4) 100%
-  );
+  --stage: linear-gradient(160deg, light-dark(#d4efff, #b5def3) 0%, light-dark(#f4fcfe, #dcecf4) 100%);
 
   --shadow-color: light-dark(rgba(17, 60, 90, 0.18), rgba(0, 0, 0, 0.6));
   --shadow-sm: 0 1px 2px light-dark(rgba(17, 40, 60, 0.05), rgba(0, 0, 0, 0.35));
-  --shadow-md:
-    0 1px 2px light-dark(rgba(17, 40, 60, 0.04), rgba(0, 0, 0, 0.3)),
-    0 12px 28px -14px var(--shadow-color);
-  --shadow-lg:
-    0 2px 4px light-dark(rgba(17, 40, 60, 0.04), rgba(0, 0, 0, 0.3)),
-    0 30px 60px -26px var(--shadow-color);
-  --ring: 0 0 0 4px
-    light-dark(rgba(80, 194, 255, 0.35), rgba(80, 194, 255, 0.45));
+  --shadow-md: 0 1px 2px light-dark(rgba(17, 40, 60, 0.04), rgba(0, 0, 0, 0.3)), 0 12px 28px -14px var(--shadow-color);
+  --shadow-lg: 0 2px 4px light-dark(rgba(17, 40, 60, 0.04), rgba(0, 0, 0, 0.3)), 0 30px 60px -26px var(--shadow-color);
+  --ring: 0 0 0 4px light-dark(rgba(80, 194, 255, 0.35), rgba(80, 194, 255, 0.45));
 
-  --font:
-    "Jost", "Futura", "Century Gothic", "Avenir Next", system-ui, sans-serif;
+  --font: "Jost", "Futura", "Century Gothic", "Avenir Next", system-ui, sans-serif;
 
   --text-xs: 0.8125rem;
   --text-sm: 0.9375rem;
@@ -134,9 +124,7 @@ body {
   background-color: var(--bg);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
-  transition:
-    background-color 0.4s var(--ease),
-    color 0.4s var(--ease);
+  transition: background-color 0.4s var(--ease), color 0.4s var(--ease);
 }
 
 body > main {
@@ -341,11 +329,8 @@ address {
   text-align: center;
   white-space: nowrap;
   cursor: pointer;
-  transition:
-    background-color var(--speed) var(--ease),
-    color var(--speed) var(--ease),
-    border-color var(--speed) var(--ease),
-    box-shadow var(--speed) var(--ease),
+  transition: background-color var(--speed) var(--ease), color var(--speed) var(--ease),
+    border-color var(--speed) var(--ease), box-shadow var(--speed) var(--ease),
     transform var(--speed) var(--ease);
 }
 
@@ -435,9 +420,7 @@ address {
   height: 44px;
   border-radius: var(--radius-pill);
   color: var(--accent-ink);
-  transition:
-    background-color var(--speed) var(--ease),
-    color var(--speed) var(--ease);
+  transition: background-color var(--speed) var(--ease), color var(--speed) var(--ease);
 }
 
 .icon-btn:hover {
@@ -469,9 +452,7 @@ address {
   border-radius: 50%;
   color: var(--accent-ink);
   cursor: pointer;
-  transition:
-    background-color var(--speed) var(--ease),
-    color var(--speed) var(--ease);
+  transition: background-color var(--speed) var(--ease), color var(--speed) var(--ease);
 }
 
 .theme-toggle:hover {
@@ -543,9 +524,7 @@ address {
   background-color: var(--surface-raised);
   font-size: var(--text-md);
   line-height: 1.4;
-  transition:
-    border-color var(--speed) var(--ease),
-    box-shadow var(--speed) var(--ease),
+  transition: border-color var(--speed) var(--ease), box-shadow var(--speed) var(--ease),
     background-color var(--speed) var(--ease);
 }
 
@@ -591,9 +570,7 @@ select.input {
   border: 1.5px solid var(--line);
   border-radius: var(--radius-md);
   background-color: var(--surface-raised);
-  transition:
-    border-color var(--speed) var(--ease),
-    box-shadow var(--speed) var(--ease);
+  transition: border-color var(--speed) var(--ease), box-shadow var(--speed) var(--ease);
 }
 
 .input-group:hover {
@@ -850,9 +827,7 @@ select.input {
   backdrop-filter: blur(4px);
   opacity: 0;
   visibility: hidden;
-  transition:
-    opacity var(--speed) var(--ease),
-    visibility var(--speed) var(--ease);
+  transition: opacity var(--speed) var(--ease), visibility var(--speed) var(--ease);
 }
 
 .modal:target {
@@ -972,9 +947,7 @@ select.input {
   padding: 0.45rem 0.85rem;
   border-radius: var(--radius-pill);
   color: var(--on-night);
-  transition:
-    background-color var(--speed) var(--ease),
-    color var(--speed) var(--ease);
+  transition: background-color var(--speed) var(--ease), color var(--speed) var(--ease);
 }
 
 .proto__link:hover {
