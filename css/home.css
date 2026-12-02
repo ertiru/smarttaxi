@@ -639,12 +639,6 @@
   gap: var(--space-5);
 }
 
-.slider__radio {
-  position: absolute;
-  opacity: 0;
-  pointer-events: none;
-}
-
 .slider__tabs {
   display: flex;
   flex-wrap: wrap;
@@ -663,19 +657,35 @@
   gap: var(--space-2);
   min-height: 44px;
   padding: var(--space-2) var(--space-4);
+  border: 0;
   border-radius: var(--radius-pill);
+  background: transparent;
+  font: inherit;
   font-size: var(--text-sm);
   font-weight: 500;
   color: var(--slate);
   cursor: pointer;
+  text-align: left;
   transition:
     background-color var(--speed) var(--ease),
     color var(--speed) var(--ease);
 }
 
-.slider__tab:hover {
+.slider__tab:hover,
+.slider__tab.is-active {
   color: var(--accent-ink);
   background-color: var(--tint-soft);
+}
+
+.slider__tab.is-active {
+  background-color: var(--contrast-bg);
+  color: var(--contrast-fg);
+}
+
+.slider__tab:focus-visible,
+.slide__arrow:focus-visible {
+  outline: 3px solid var(--accent-ink);
+  outline-offset: 2px;
 }
 
 .slider__viewport {
@@ -758,8 +768,11 @@
   justify-content: center;
   width: 48px;
   height: 48px;
+  padding: 0;
   border: 1.5px solid var(--line);
   border-radius: 50%;
+  background: transparent;
+  font: inherit;
   color: var(--ink);
   cursor: pointer;
   transition:
@@ -818,34 +831,6 @@
   object-fit: cover;
   padding: 0;
   mix-blend-mode: normal;
-}
-
-#slide-2:checked ~ .slider__viewport .slider__track {
-  transform: translateX(-100%);
-}
-
-#slide-3:checked ~ .slider__viewport .slider__track {
-  transform: translateX(-200%);
-}
-
-#slide-4:checked ~ .slider__viewport .slider__track {
-  transform: translateX(-300%);
-}
-
-#slide-1:checked ~ .slider__tabs [for="slide-1"],
-#slide-2:checked ~ .slider__tabs [for="slide-2"],
-#slide-3:checked ~ .slider__tabs [for="slide-3"],
-#slide-4:checked ~ .slider__tabs [for="slide-4"] {
-  background-color: var(--contrast-bg);
-  color: var(--contrast-fg);
-}
-
-#slide-1:focus-visible ~ .slider__tabs [for="slide-1"],
-#slide-2:focus-visible ~ .slider__tabs [for="slide-2"],
-#slide-3:focus-visible ~ .slider__tabs [for="slide-3"],
-#slide-4:focus-visible ~ .slider__tabs [for="slide-4"] {
-  outline: 3px solid var(--accent-ink);
-  outline-offset: 2px;
 }
 
 .experience {

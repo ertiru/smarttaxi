@@ -154,7 +154,7 @@
             >
           </li>
           <li><a class="navbar__link" href="services.html">Services</a></li>
-          <li><a class="navbar__link" href="contact.html">Apliko për punë</a></li>
+          <li><a class="navbar__link" href="apply.html">Apliko për punë</a></li>
           <li><a class="navbar__link" href="contact.html">Merr taksi</a></li>
           <li><a class="navbar__link" href="contact.html">Na kontakto</a></li>
         </ul>
@@ -277,7 +277,7 @@
         </div>
       </section>
 
-      <section class="routes" aria-labelledby="routes-title">
+      <section class="routes" >
         <div class="container routes__inner">
           <div class="routes__panel">
             <div class="section-head">
@@ -603,61 +603,53 @@
             aria-roledescription="carousel"
             aria-label="Shërbimet e Smart Taxi"
           >
-            <input
-              class="slider__radio"
-              type="radio"
-              name="service-slide"
-              id="slide-1"
-              aria-label="Airport Transportation"
-              checked
-            />
-            <input
-              class="slider__radio"
-              type="radio"
-              name="service-slide"
-              id="slide-2"
-              aria-label="Company Contract"
-            />
-            <input
-              class="slider__radio"
-              type="radio"
-              name="service-slide"
-              id="slide-3"
-              aria-label="Home Pickup"
-            />
-            <input
-              class="slider__radio"
-              type="radio"
-              name="service-slide"
-              id="slide-4"
-              aria-label="Anytime Customer Support"
-            />
             <div class="slider__tabs">
-              <label class="slider__tab" for="slide-1"
+              <button
+                class="slider__tab is-active"
+                type="button"
+                data-slide-to="0"
+                aria-controls="slide-1"
+                aria-pressed="true"
                 ><svg class="icon" aria-hidden="true" focusable="false">
                   <use href="#i-plane"></use></svg
-                >Airport Transportation</label
+                >Airport Transportation</button
               >
-              <label class="slider__tab" for="slide-2"
+              <button
+                class="slider__tab"
+                type="button"
+                data-slide-to="1"
+                aria-controls="slide-2"
+                aria-pressed="false"
                 ><svg class="icon" aria-hidden="true" focusable="false">
                   <use href="#i-briefcase"></use></svg
-                >Company Contract</label
+                >Company Contract</button
               >
-              <label class="slider__tab" for="slide-3"
+              <button
+                class="slider__tab"
+                type="button"
+                data-slide-to="2"
+                aria-controls="slide-3"
+                aria-pressed="false"
                 ><svg class="icon" aria-hidden="true" focusable="false">
                   <use href="#i-home"></use></svg
-                >Home Pickup</label
+                >Home Pickup</button
               >
-              <label class="slider__tab" for="slide-4"
+              <button
+                class="slider__tab"
+                type="button"
+                data-slide-to="3"
+                aria-controls="slide-4"
+                aria-pressed="false"
                 ><svg class="icon" aria-hidden="true" focusable="false">
                   <use href="#i-headset"></use></svg
-                >Anytime Customer Support</label
+                >Anytime Customer Support</button
               >
             </div>
             <div class="slider__viewport">
-              <ul class="slider__track">
+              <ul class="slider__track" aria-live="polite">
                 <li
                   class="slide"
+                  id="slide-1"
                   aria-roledescription="slide"
                   aria-label="1 nga 4: Airport Transportation"
                 >
@@ -694,21 +686,23 @@
                       </li>
                     </ul>
                     <div class="slide__nav">
-                      <label
+                      <button
                         class="slide__arrow"
-                        for="slide-4"
-                        aria-hidden="true"
+                        type="button"
+                        data-slide-step="-1"
+                        aria-label="Shërbimi i mëparshëm"
                         ><svg class="icon" aria-hidden="true" focusable="false">
                           <use href="#i-chevron-left"></use></svg
-                      ></label>
-                      <label
+                      ></button>
+                      <button
                         class="slide__arrow"
-                        for="slide-2"
-                        aria-hidden="true"
+                        type="button"
+                        data-slide-step="1"
+                        aria-label="Shërbimi i ardhshëm"
                         ><svg class="icon" aria-hidden="true" focusable="false">
                           <use href="#i-chevron-right"></use></svg
-                      ></label>
-                      <span class="slide__count">1 / 4</span>
+                      ></button>
+                      <span class="slide__count" data-slide-count aria-live="polite">1 / 4</span>
                     </div>
                   </div>
                   <div class="slide__media stage">
@@ -723,6 +717,7 @@
                 </li>
                 <li
                   class="slide"
+                  id="slide-2"
                   aria-roledescription="slide"
                   aria-label="2 nga 4: Company Contract"
                 >
@@ -759,21 +754,23 @@
                       </li>
                     </ul>
                     <div class="slide__nav">
-                      <label
+                      <button
                         class="slide__arrow"
-                        for="slide-1"
-                        aria-hidden="true"
+                        type="button"
+                        data-slide-step="-1"
+                        aria-label="Shërbimi i mëparshëm"
                         ><svg class="icon" aria-hidden="true" focusable="false">
                           <use href="#i-chevron-left"></use></svg
-                      ></label>
-                      <label
+                      ></button>
+                      <button
                         class="slide__arrow"
-                        for="slide-3"
-                        aria-hidden="true"
+                        type="button"
+                        data-slide-step="1"
+                        aria-label="Shërbimi i ardhshëm"
                         ><svg class="icon" aria-hidden="true" focusable="false">
                           <use href="#i-chevron-right"></use></svg
-                      ></label>
-                      <span class="slide__count">2 / 4</span>
+                      ></button>
+                      <span class="slide__count" data-slide-count aria-live="polite">2 / 4</span>
                     </div>
                   </div>
                   <div class="slide__media stage">
@@ -788,6 +785,7 @@
                 </li>
                 <li
                   class="slide"
+                  id="slide-3"
                   aria-roledescription="slide"
                   aria-label="3 nga 4: Home Pickup"
                 >
@@ -823,21 +821,23 @@
                       </li>
                     </ul>
                     <div class="slide__nav">
-                      <label
+                      <button
                         class="slide__arrow"
-                        for="slide-2"
-                        aria-hidden="true"
+                        type="button"
+                        data-slide-step="-1"
+                        aria-label="Shërbimi i mëparshëm"
                         ><svg class="icon" aria-hidden="true" focusable="false">
                           <use href="#i-chevron-left"></use></svg
-                      ></label>
-                      <label
+                      ></button>
+                      <button
                         class="slide__arrow"
-                        for="slide-4"
-                        aria-hidden="true"
+                        type="button"
+                        data-slide-step="1"
+                        aria-label="Shërbimi i ardhshëm"
                         ><svg class="icon" aria-hidden="true" focusable="false">
                           <use href="#i-chevron-right"></use></svg
-                      ></label>
-                      <span class="slide__count">3 / 4</span>
+                      ></button>
+                      <span class="slide__count" data-slide-count aria-live="polite">3 / 4</span>
                     </div>
                   </div>
                   <div class="slide__media slide__media--photo">
@@ -852,6 +852,7 @@
                 </li>
                 <li
                   class="slide"
+                  id="slide-4"
                   aria-roledescription="slide"
                   aria-label="4 nga 4: Anytime Customer Support"
                 >
@@ -888,21 +889,23 @@
                       </li>
                     </ul>
                     <div class="slide__nav">
-                      <label
+                      <button
                         class="slide__arrow"
-                        for="slide-3"
-                        aria-hidden="true"
+                        type="button"
+                        data-slide-step="-1"
+                        aria-label="Shërbimi i mëparshëm"
                         ><svg class="icon" aria-hidden="true" focusable="false">
                           <use href="#i-chevron-left"></use></svg
-                      ></label>
-                      <label
+                      ></button>
+                      <button
                         class="slide__arrow"
-                        for="slide-1"
-                        aria-hidden="true"
+                        type="button"
+                        data-slide-step="1"
+                        aria-label="Shërbimi i ardhshëm"
                         ><svg class="icon" aria-hidden="true" focusable="false">
                           <use href="#i-chevron-right"></use></svg
-                      ></label>
-                      <span class="slide__count">4 / 4</span>
+                      ></button>
+                      <span class="slide__count" data-slide-count aria-live="polite">4 / 4</span>
                     </div>
                   </div>
                   <div class="slide__media stage">
@@ -1112,7 +1115,7 @@
               <h2 id="footer-pages">Faqet</h2>
               <ul class="footer__list">
                 <li><a href="services.html">Services</a></li>
-                <li><a href="contact.html">Apliko për punë</a></li>
+                <li><a href="apply.html">Apliko për punë</a></li>
                 <li><a href="contact.html">Na kontakto</a></li>
                 <li><a href="login.html">Login</a></li>
               </ul>
@@ -1127,5 +1130,6 @@
         </div>
       </div>
     </footer>
+    <script src="js/service-slider.js"></script>
   </body>
 </html>
