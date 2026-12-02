@@ -9,7 +9,6 @@
     <meta name="theme-color" content="#50C2FF">
     <link rel="icon" href="assets/images/smart-taxi-logo.png">
     <link rel="alternate" hreflang="sq" href="login.html">
-    <link rel="alternate" hreflang="en" href="en/login.html">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&amp;display=swap">
@@ -40,7 +39,7 @@
     <a class="skip-link" href="#main">Kalo te përmbajtja</a>
     <header class="site-header">
       <nav class="navbar container" aria-label="Navigimi kryesor">
-        <a class="navbar__brand" href="../index.html">
+        <a class="navbar__brand" href="index.html">
           <img class="navbar__logo logo" src="assets/images/smart-taxi-logo.png" alt="Smart Taxi, faqja kryesore" width="720" height="360">
         </a>
         <input class="navbar__toggle-input" type="checkbox" id="nav-toggle" aria-label="Hap ose mbyll menunë">
@@ -50,11 +49,11 @@
           <span class="navbar__toggle-bar"></span>
         </label>
         <ul class="navbar__menu">
-          <li><a class="navbar__link" href="../index.html">Home</a></li>
-          <li><a class="navbar__link" href="../services.html">Services</a></li>
-          <li><a class="navbar__link" href="../apply.html">Apliko për punë</a></li>
-          <li><a class="navbar__link" href="../reserve.html">Merr taksi</a></li>
-          <li><a class="navbar__link" href="../contact.html">Na kontakto</a></li>
+          <li><a class="navbar__link" href="index.html">Home</a></li>
+          <li><a class="navbar__link" href="services.html">Services</a></li>
+          <li><a class="navbar__link" href="contact.html">Apliko për punë</a></li>
+          <li><a class="navbar__link" href="contact.html">Merr taksi</a></li>
+          <li><a class="navbar__link" href="contact.html">Na kontakto</a></li>
         </ul>
         <div class="navbar__actions">
           <a class="navbar__icon-link" href="login.html" aria-label="Kyçu në llogarinë tënde">
@@ -70,7 +69,6 @@
             </summary>
             <ul class="dropdown__panel">
               <li><a class="dropdown__item" href="login.html" hreflang="sq" lang="sq" aria-current="true"><img class="flag" src="assets/icons/flag-al.svg" alt="" width="28" height="20">Shqip</a></li>
-              <li><a class="dropdown__item" href="en/login.html" hreflang="en" lang="en"><img class="flag" src="assets/icons/flag-gb.svg" alt="" width="28" height="20">English</a></li>
             </ul>
           </details>
         </div>
@@ -95,7 +93,7 @@
               <label class="role-tabs__tab" for="role-driver"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>Shofer</label>
               <label class="role-tabs__tab" for="role-staff"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-id-card"></use></svg>Staf</label>
             </div>
-            <form class="form role-panel role-panel--customer" action="../customer/reserve.html" method="post" aria-labelledby="customer-title">
+            <form class="form role-panel role-panel--customer" action="contact.html" method="post" aria-labelledby="customer-title">
               <h2 class="role-panel__title" id="customer-title">Login si klient</h2>
               <div class="field">
                 <label class="field__label" for="customer-id">Email ose numër telefoni</label>
@@ -117,7 +115,7 @@
               <button class="btn btn--primary btn--lg btn--block" type="submit">Login</button>
               <p class="auth__switch">Don't have an account? <a class="link" href="register.html">Register</a></p>
             </form>
-            <form class="form role-panel role-panel--driver" action="../driver/dashboard.html" method="post" aria-labelledby="driver-title">
+            <form class="form role-panel role-panel--driver" action="login.html" method="post" aria-labelledby="driver-title">
               <h2 class="role-panel__title" id="driver-title">Login as Driver</h2>
               <div class="field">
                 <label class="field__label" for="driver-id">Numri personal</label>
@@ -136,7 +134,7 @@
               </div>
               <button class="btn btn--primary btn--lg btn--block" type="submit">Login</button>
             </form>
-            <form class="form role-panel role-panel--staff" action="../staff/dashboard.html" method="post" aria-labelledby="staff-title">
+            <form class="form role-panel role-panel--staff" action="login.html" method="post" aria-labelledby="staff-title">
               <h2 class="role-panel__title" id="staff-title">Login as Staff</h2>
               <div class="field">
                 <label class="field__label" for="staff-id">Numri personal</label>
@@ -163,11 +161,11 @@
       <div class="container">
         <div class="footer__top">
           <div class="footer__brand">
-            <a class="footer__logo" href="../index.html">
+            <a class="footer__logo" href="index.html">
               <img class=" logo" src="assets/images/smart-taxi-logo.png" alt="Smart Taxi" width="720" height="360">
             </a>
             <p>Taksi e sigurt dhe e shpejtë në Vushtrri dhe rajon. Rezervo online ose na thirr, 24 orë në ditë.</p>
-            <a class="btn btn--primary" href="../reserve.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Merr taksi</a>
+            <a class="btn btn--primary" href="contact.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg>Merr taksi</a>
           </div>
           <div class="footer__cols">
             <section class="footer__col" aria-labelledby="footer-contact">
@@ -191,15 +189,15 @@
               <h2 id="footer-location">Lokacioni</h2>
               <address class="footer__list">
                 <span><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>Vushtrri, Kosovë</span>
-                <a href="../contact.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map"></use></svg>Shiko në hartë</a>
+                <a href="contact.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map"></use></svg>Shiko në hartë</a>
               </address>
             </section>
             <nav class="footer__col" aria-labelledby="footer-pages">
               <h2 id="footer-pages">Faqet</h2>
               <ul class="footer__list">
-                <li><a href="../services.html">Services</a></li>
-                <li><a href="../apply.html">Apliko për punë</a></li>
-                <li><a href="../contact.html">Na kontakto</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Apliko për punë</a></li>
+                <li><a href="contact.html">Na kontakto</a></li>
                 <li><a href="login.html">Login</a></li>
               </ul>
             </nav>
@@ -213,9 +211,9 @@
     </footer>
     <nav class="proto" aria-label="Pamjet e prototipit">
       <span class="proto__label"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-info"></use></svg>Pamjet e prototipit</span>
-      <a class="proto__link" href="../customer/reserve.html">Klient</a>
-      <a class="proto__link" href="../driver/dashboard.html">Shofer</a>
-      <a class="proto__link" href="../staff/dashboard.html">Staf</a>
+      <a class="proto__link" href="contact.html">Klient</a>
+      <a class="proto__link" href="login.html">Shofer</a>
+      <a class="proto__link" href="login.html">Staf</a>
     </nav>
   </body>
 </html>
