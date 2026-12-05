@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vehicles | Smart Taxi Staff</title>
+    <meta name="description" content="Smart Taxi fleet: vehicles, plates, drivers and status.">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#50C2FF">
+    <link rel="icon" href="../assets/images/smart-taxi-logo.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&amp;display=swap">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/site.css">
+  </head>
+  <body class="app">
+    <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="i-car" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9L18 10l-2.7-3.6A2 2 0 0 0 13.7 6H8.3a2 2 0 0 0-1.6.9L4 10l-1.5.6C1.7 10.9 1 11.6 1 12.5V16c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M9 17h6"/></symbol>
+      <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h4"/></symbol>
+      <symbol id="i-contrast" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></symbol>
+      <symbol id="i-dashboard" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></symbol>
+      <symbol id="i-euro" viewBox="0 0 24 24"><path d="M4 10h12M4 14h9"/><path d="M19 6a7.7 7.7 0 0 0-5.2-2A7.9 7.9 0 0 0 6 12c0 4.4 3.5 8 7.8 8 2 0 3.8-.8 5.2-2"/></symbol>
+      <symbol id="i-log-out" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/></symbol>
+      <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></symbol>
+      <symbol id="i-steering" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/><path d="M14 12h7.5M2.5 12H10M12 14v7.8"/></symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24"><path d="M12.6 2.6A2 2 0 0 0 11.2 2H4a2 2 0 0 0-2 2v7.2a2 2 0 0 0 .6 1.4l8.7 8.7a2.4 2.4 0 0 0 3.4 0l6.6-6.6a2.4 2.4 0 0 0 0-3.4z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+    </svg>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="sidebar">
+      <a class="sidebar__brand" href="dashboard.html">
+        <img class=" logo" src="../assets/images/smart-taxi-logo.png" alt="Smart Taxi staff dashboard" width="720" height="360">
+      </a>
+      <nav class="sidebar__nav" aria-label="Staff navigation">
+        <p class="sidebar__label">Management</p>
+        <ul class="sidebar__menu">
+          <li><a class="sidebar__link" href="dashboard.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-dashboard"></use></svg><span>Dashboard</span></a></li>
+          <li><a class="sidebar__link" href="bookings.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clipboard"></use></svg><span>Bookings</span><span class="sidebar__count" aria-label="7 open">7</span></a></li>
+          <li><a class="sidebar__link" href="drivers.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-users"></use></svg><span>Drivers</span></a></li>
+          <li><a class="sidebar__link" href="vehicles.html" aria-current="page"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-car"></use></svg><span>Vehicles</span></a></li>
+          <li><a class="sidebar__link" href="payments.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-euro"></use></svg><span>Payments</span></a></li>
+          <li><a class="sidebar__link" href="settings.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-settings"></use></svg><span>Settings</span></a></li>
+        </ul>
+      </nav>
+      <div class="sidebar__foot">
+        <strong>Dispatch line</strong>
+        <a href="tel:080030330">0800 303 30</a>
+      </div>
+    </aside>
+    <div class="app__main">
+      <header class="topbar">
+        <div class="topbar__title">
+          <h1>Vehicles</h1>
+          <p>9 vehicles in the fleet</p>
+        </div>
+        <div class="topbar__actions">
+
+          <input class="theme-toggle__input" type="checkbox" id="theme-toggle" role="switch" autocomplete="off" aria-label="Dark theme">
+          <label class="theme-toggle" for="theme-toggle" title="Switch between light and dark theme" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-contrast"></use></svg></label>
+          <details class="dropdown profile">
+            <summary class="profile__trigger" aria-label="Profile menu: Leonora Gashi">
+              <span class="avatar" aria-hidden="true">LG</span>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-chevron-down"></use></svg>
+            </summary>
+            <div class="dropdown__panel">
+              <div class="dropdown__user">
+                <span class="avatar" aria-hidden="true">LG</span>
+                <div>
+                  <strong>Leonora Gashi</strong>
+                  <span>Dispatcher, staff</span>
+                </div>
+              </div>
+              <a class="dropdown__item dropdown__item--danger" href="../login.html"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-log-out"></use></svg>Log Out</a>
+            </div>
+          </details>
+        </div>
+      </header>
+      <main id="main" class="app__content">
+        <ul class="cards">
+          <li class="entity">
+            <div class="entity__photo">
+              <img src="../assets/images/car-seat-ateca.webp" alt="Seat Ateca with plate 02-303-ST" width="1200" height="800" loading="lazy">
+            </div>
+            <div class="entity__head">
+              <div class="entity__title">
+                <h3>Seat Ateca</h3>
+                <span>White, 2023</span>
+              </div>
+              <span class="badge badge--warn">On a trip</span>
+            </div>
+            <dl class="details">
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>Plate</dt><dd><span class="plate">02-303-ST</span></dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>Driver</dt><dd>Driton Berisha</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>Location</dt><dd>Bus station, Vushtrri</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-route"></use></svg>Odometer</dt><dd>48,200 km</dd></div>
+            </dl>
+          </li>
+          <li class="entity">
+            <div class="entity__photo">
+              <img src="../assets/images/car-hyundai-tucson.webp" alt="Hyundai Tucson with plate 02-304-ST" width="1200" height="800" loading="lazy">
+            </div>
+            <div class="entity__head">
+              <div class="entity__title">
+                <h3>Hyundai Tucson</h3>
+                <span>White, 2024</span>
+              </div>
+              <span class="badge badge--ok">Available</span>
+            </div>
+            <dl class="details">
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>Plate</dt><dd><span class="plate">02-304-ST</span></dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>Driver</dt><dd>Valon Hoxha</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>Location</dt><dd>Vushtrri Castle</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-route"></use></svg>Odometer</dt><dd>21,750 km</dd></div>
+            </dl>
+          </li>
+          <li class="entity">
+            <div class="entity__photo">
+              <img src="../assets/images/car-byd-seal-u.webp" alt="BYD Seal U with plate 02-305-ST" width="1200" height="800" loading="lazy">
+            </div>
+            <div class="entity__head">
+              <div class="entity__title">
+                <h3>BYD Seal U</h3>
+                <span>Pearl white, 2025</span>
+              </div>
+              <span class="badge badge--ok">Available</span>
+            </div>
+            <dl class="details">
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>Plate</dt><dd><span class="plate">02-305-ST</span></dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>Driver</dt><dd>Blerim Mustafa</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>Location</dt><dd>City park, Vushtrri</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-route"></use></svg>Odometer</dt><dd>9,300 km</dd></div>
+            </dl>
+          </li>
+          <li class="entity">
+            <div class="entity__photo">
+              <img src="../assets/images/car-seat-ateca.webp" alt="Seat Ateca with plate 02-306-ST" width="1200" height="800" loading="lazy">
+            </div>
+            <div class="entity__head">
+              <div class="entity__title">
+                <h3>Seat Ateca</h3>
+                <span>White, 2023</span>
+              </div>
+              <span class="badge badge--warn">On a trip</span>
+            </div>
+            <dl class="details">
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>Plate</dt><dd><span class="plate">02-306-ST</span></dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>Driver</dt><dd>Arta Gashi</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>Location</dt><dd>Pristina Airport</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-route"></use></svg>Odometer</dt><dd>52,900 km</dd></div>
+            </dl>
+          </li>
+          <li class="entity">
+            <div class="entity__photo">
+              <img src="../assets/images/car-hyundai-tucson.webp" alt="Hyundai Tucson with plate 02-307-ST" width="1200" height="800" loading="lazy">
+            </div>
+            <div class="entity__head">
+              <div class="entity__title">
+                <h3>Hyundai Tucson</h3>
+                <span>White, 2024</span>
+              </div>
+              <span class="badge badge--ok">Available</span>
+            </div>
+            <dl class="details">
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>Plate</dt><dd><span class="plate">02-307-ST</span></dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>Driver</dt><dd>Fatos Krasniqi</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>Location</dt><dd>Train station, Vushtrri</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-route"></use></svg>Odometer</dt><dd>30,100 km</dd></div>
+            </dl>
+          </li>
+          <li class="entity">
+            <div class="entity__photo">
+              <img src="../assets/images/car-byd-seal-u.webp" alt="BYD Seal U with plate 02-308-ST" width="1200" height="800" loading="lazy">
+            </div>
+            <div class="entity__head">
+              <div class="entity__title">
+                <h3>BYD Seal U</h3>
+                <span>Pearl white, 2025</span>
+              </div>
+              <span class="badge badge--ok">Available</span>
+            </div>
+            <dl class="details">
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>Plate</dt><dd><span class="plate">02-308-ST</span></dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>Driver</dt><dd>Labinot Shala</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>Location</dt><dd>Stanovc i Epërm</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-route"></use></svg>Odometer</dt><dd>7,850 km</dd></div>
+            </dl>
+          </li>
+          <li class="entity">
+            <div class="entity__photo">
+              <img src="../assets/images/car-seat-ateca.webp" alt="Seat Ateca with plate 02-309-ST" width="1200" height="800" loading="lazy">
+            </div>
+            <div class="entity__head">
+              <div class="entity__title">
+                <h3>Seat Ateca</h3>
+                <span>White, 2022</span>
+              </div>
+              <span class="badge badge--warn">On a trip</span>
+            </div>
+            <dl class="details">
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>Plate</dt><dd><span class="plate">02-309-ST</span></dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>Driver</dt><dd>Kushtrim Bytyqi</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>Location</dt><dd>Mitrovica centre</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-route"></use></svg>Odometer</dt><dd>88,400 km</dd></div>
+            </dl>
+          </li>
+          <li class="entity">
+            <div class="entity__photo">
+              <img src="../assets/images/car-hyundai-tucson.webp" alt="Hyundai Tucson with plate 02-310-ST" width="1200" height="800" loading="lazy">
+            </div>
+            <div class="entity__head">
+              <div class="entity__title">
+                <h3>Hyundai Tucson</h3>
+                <span>White, 2023</span>
+              </div>
+              <span class="badge">Parked</span>
+            </div>
+            <dl class="details">
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>Plate</dt><dd><span class="plate">02-310-ST</span></dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>Driver</dt><dd>Agron Rexhepi</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>Location</dt><dd>Last seen: garage</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-route"></use></svg>Odometer</dt><dd>61,020 km</dd></div>
+            </dl>
+          </li>
+          <li class="entity">
+            <div class="entity__photo">
+              <img src="../assets/images/car-byd-seal-u.webp" alt="BYD Seal U with plate 02-311-ST" width="1200" height="800" loading="lazy">
+            </div>
+            <div class="entity__head">
+              <div class="entity__title">
+                <h3>BYD Seal U</h3>
+                <span>Pearl white, 2025</span>
+              </div>
+              <span class="badge badge--ok">Available</span>
+            </div>
+            <dl class="details">
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-tag"></use></svg>Plate</dt><dd><span class="plate">02-311-ST</span></dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-steering"></use></svg>Driver</dt><dd>Mimoza Halili</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-map-pin"></use></svg>Location</dt><dd>Last seen: Novolan</dd></div>
+              <div><dt><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-route"></use></svg>Odometer</dt><dd>12,640 km</dd></div>
+            </dl>
+          </li>
+        </ul>
+      </main>
+    </div>
+  </body>
+</html>
