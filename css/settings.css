@@ -1,0 +1,97 @@
+.settings-page .settings-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-5);
+}
+
+.settings-page .settings-grid > .panel {
+  flex: 1 1 26rem;
+}
+
+.settings-page .manage-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-page .manage-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.settings-page .manage-list li:last-child {
+  border-bottom: 0;
+}
+
+.settings-page .manage-list__info {
+  display: flex;
+  flex: 1;
+  min-width: 0;
+  flex-direction: column;
+  font-size: var(--text-sm);
+  line-height: 1.3;
+}
+
+.settings-page .manage-list__info strong {
+  font-size: var(--text-md);
+  font-weight: 500;
+}
+
+.settings-page .manage-list__info span {
+  color: var(--slate);
+}
+
+.settings-page .manage-list__actions {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.settings-page .danger-zone {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.settings-page .danger-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--danger-line);
+  border-radius: var(--radius-md);
+  background-color: var(--danger-tint);
+}
+
+.settings-page .danger-row div {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.35;
+}
+
+.settings-page .danger-row strong {
+  font-weight: 500;
+}
+
+.settings-page .danger-row span {
+  color: var(--slate);
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 640px) {
+  .settings-page .settings-grid {
+    gap: var(--space-4);
+  }
+
+  .settings-page .manage-list li {
+    gap: var(--space-2);
+  }
+
+  .settings-page .danger-row {
+    align-items: flex-start;
+  }
+}
