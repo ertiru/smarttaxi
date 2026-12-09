@@ -1,3 +1,10 @@
+/* Styles used only by staff/bookings.html. */
+
+.sidebar__link[aria-current="page"] .sidebar__count {
+  background-color: rgba(17, 24, 32, 0.15);
+  color: var(--brand-night);
+}
+
 .booking-page__metrics {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -47,6 +54,7 @@
     grid-template-columns: 1fr;
   }
 }
+
 :root {
   color-scheme: light;
   --signal: #50c2ff;

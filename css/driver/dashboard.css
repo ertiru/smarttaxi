@@ -1,0 +1,340 @@
+/* Styles used only by driver/dashboard.html. */
+
+.driver-strip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.driver-strip__info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex: 1;
+  min-width: 0;
+  line-height: 1.35;
+}
+
+.driver-strip__info strong {
+  font-weight: 500;
+}
+
+.driver-strip__info span {
+  font-size: var(--text-sm);
+  color: var(--slate);
+}
+
+.driver-strip .icon-btn {
+  border: 1.5px solid var(--line);
+}
+
+.driver-app {
+  background-color: var(--bg);
+}
+
+.driver-header .navbar {
+  min-height: 76px;
+}
+
+.driver-header .navbar__brand {
+  flex: 0 0 auto;
+}
+
+.driver-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+  padding-block: var(--space-6) var(--space-8);
+}
+
+.driver-hello {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.driver-hello h1 {
+  font-size: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+}
+
+.driver-hello p {
+  color: var(--slate);
+}
+
+.status-pill {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-2) var(--space-5) var(--space-2) var(--space-2);
+  border-radius: var(--radius-pill);
+  background-color: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+
+.status-pill__dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--ok-tint);
+}
+
+.status-pill__dot::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--ok);
+  box-shadow: 0 0 0 4px rgba(18, 128, 90, 0.18);
+}
+
+.status-pill__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.status-pill__text span {
+  font-size: var(--text-xs);
+  color: var(--slate);
+}
+
+.status-pill__text strong {
+  font-weight: 600;
+}
+
+.status-busy {
+  display: none;
+}
+
+.driver-app:has(#active-trip:target) .status-available {
+  display: none;
+}
+
+.driver-app:has(#active-trip:target) .status-busy {
+  display: inline;
+}
+
+.driver-app:has(#active-trip:target) .status-pill__dot {
+  background-color: var(--warn-tint);
+}
+
+.driver-app:has(#active-trip:target) .status-pill__dot::before {
+  background-color: var(--warn);
+  box-shadow: 0 0 0 4px rgba(154, 91, 0, 0.18);
+}
+
+.incoming {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  padding: var(--space-6);
+  border: 2px solid var(--signal);
+  border-radius: var(--radius-xl);
+  background-color: var(--surface);
+  box-shadow: 0 0 0 8px rgba(80, 194, 255, 0.15), var(--shadow-lg);
+}
+
+.incoming__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.incoming__head h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-xl);
+}
+
+.incoming__ping {
+  display: flex;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--signal);
+  animation: ping 1.6s var(--ease) infinite;
+}
+
+@keyframes ping {
+  0% {
+    box-shadow: 0 0 0 0 rgba(80, 194, 255, 0.6);
+  }
+  100% {
+    box-shadow: 0 0 0 14px rgba(80, 194, 255, 0);
+  }
+}
+
+.incoming__body {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+}
+
+.incoming__body .route {
+  flex: 1 1 18rem;
+  font-size: var(--text-lg);
+}
+
+.incoming__figures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  flex: 1 1 18rem;
+}
+
+.figure {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 7rem;
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background-color: var(--tint-soft);
+}
+
+.figure span {
+  font-size: var(--text-xs);
+  color: var(--slate);
+}
+
+.figure strong {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.incoming__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.incoming__actions .btn {
+  flex: 1 1 12rem;
+}
+
+.driver-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.driver-section > h2 {
+  font-size: var(--text-xl);
+}
+
+.driver-section > p {
+  color: var(--slate);
+  margin-top: calc(-1 * var(--space-3));
+}
+
+.other-card {
+  flex: 1 1 17rem;
+  max-width: none;
+}
+
+.other-card .figures-inline {
+  display: flex;
+  justify-content: space-between;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--line-soft);
+  font-size: var(--text-sm);
+  color: var(--slate);
+}
+
+.other-card .figures-inline strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.trip {
+  display: none;
+  flex-direction: column;
+  gap: var(--space-5);
+  scroll-margin-top: 100px;
+}
+
+.trip:target {
+  display: flex;
+}
+
+.trip__layout {
+  display: flex;
+  gap: var(--space-5);
+  align-items: stretch;
+}
+
+.trip__info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  flex: 1 1 0;
+}
+
+.trip__map {
+  flex: 1.4 1 0;
+  min-height: 26rem;
+}
+
+.driver-app:has(#active-trip:target) .incoming,
+.driver-app:has(#active-trip:target) .empty-state,
+.driver-app:has(#trip-completed:target) .incoming,
+.driver-app:has(#booking-declined:target) .incoming {
+  display: none;
+}
+
+.empty-state {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-7) var(--space-5);
+  border: 2px dashed var(--line);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  color: var(--slate);
+}
+
+.empty-state .icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  color: var(--accent-ink);
+}
+
+.empty-state h2 {
+  font-size: var(--text-xl);
+  color: var(--ink);
+}
+
+.driver-app:has(#trip-completed:target) .empty-state,
+.driver-app:has(#booking-declined:target) .empty-state {
+  display: flex;
+}
+
+@media (max-width: 1100px) {
+  .trip__layout {
+    flex-direction: column;
+  }
+
+  .live-map {
+    min-height: 22rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .incoming {
+    padding: var(--space-5);
+    border-radius: var(--radius-lg);
+  }
+
+  .status-pill {
+    width: 100%;
+  }
+}

@@ -1,0 +1,80 @@
+/* Styles used only by register.html. */
+
+.auth__card--wide {
+  width: min(36rem, 100%);
+}
+
+.card-picker {
+  display: none;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: 0;
+  border: 0;
+  animation: panel-in 0.3s var(--ease);
+}
+
+.form:has(#register-account:not(:placeholder-shown)) .card-picker {
+  display: flex;
+}
+
+.card-picker legend {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.card-picker__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.card-option {
+  position: relative;
+  flex: 1 1 6.5rem;
+}
+
+.card-option input {
+  position: absolute;
+  opacity: 0;
+}
+
+.card-option label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-2);
+  border: 1.5px solid var(--line);
+  border-radius: var(--radius-md);
+  background-color: var(--surface);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--slate);
+  cursor: pointer;
+  transition: border-color var(--speed) var(--ease), box-shadow var(--speed) var(--ease),
+    background-color var(--speed) var(--ease);
+}
+
+.card-option svg {
+  width: 64px;
+  height: 40px;
+  border-radius: 6px;
+  box-shadow: 0 0 0 1px rgba(17, 24, 32, 0.08);
+}
+
+.card-option label:hover {
+  border-color: var(--sky);
+}
+
+.card-option input:checked + label {
+  border-color: var(--signal);
+  background-color: var(--tint-soft);
+  box-shadow: var(--ring);
+  color: var(--ink);
+}
+
+.card-option input:focus-visible + label {
+  outline: 3px solid var(--accent-ink);
+  outline-offset: 2px;
+}

@@ -1,0 +1,111 @@
+/* Styles used only by login.html. */
+
+@media (max-width: 640px) {
+  .site-footer:has(~ .proto) {
+    padding-bottom: 5.5rem;
+  }
+}
+
+.role-switch {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.role-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.role-tabs {
+  display: flex;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  border-radius: var(--radius-pill);
+  background-color: var(--tint-soft);
+}
+
+.role-tabs__tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  flex: 1;
+  min-height: 44px;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--slate);
+  cursor: pointer;
+  transition: background-color var(--speed) var(--ease), color var(--speed) var(--ease),
+    box-shadow var(--speed) var(--ease);
+}
+
+.role-tabs__tab:hover {
+  color: var(--accent-ink);
+}
+
+#role-customer:checked ~ .role-tabs [for="role-customer"],
+#role-driver:checked ~ .role-tabs [for="role-driver"],
+#role-staff:checked ~ .role-tabs [for="role-staff"] {
+  background-color: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-md);
+}
+
+#role-customer:focus-visible ~ .role-tabs [for="role-customer"],
+#role-driver:focus-visible ~ .role-tabs [for="role-driver"],
+#role-staff:focus-visible ~ .role-tabs [for="role-staff"] {
+  outline: 3px solid var(--accent-ink);
+  outline-offset: 2px;
+}
+
+.role-panel {
+  display: none;
+  flex-direction: column;
+  gap: var(--space-5);
+  animation: panel-in 0.3s var(--ease);
+}
+
+#role-customer:checked ~ .role-panel--customer,
+#role-driver:checked ~ .role-panel--driver,
+#role-staff:checked ~ .role-panel--staff {
+  display: flex;
+}
+
+.role-panel__title {
+  font-size: var(--text-lg);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.auth__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  font-size: var(--text-sm);
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 32px;
+  cursor: pointer;
+}
+
+.check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent-ink);
+}
+
+@media (max-width: 640px) {
+  .role-tabs__tab .icon {
+    display: none;
+  }
+}

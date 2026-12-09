@@ -1,0 +1,204 @@
+/* Styles used only by staff/settings.html. */
+
+.btn--danger {
+  background-color: var(--danger-strong);
+  color: #ffffff;
+}
+
+.btn--danger:hover {
+  background-color: #a11f1f;
+}
+
+.modal__dialog > h2 {
+  font-size: var(--text-xl);
+}
+
+.modal__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--danger-tint);
+  color: var(--danger);
+}
+
+.live-map__legend .is-offline::before {
+  background-color: var(--mist);
+}
+
+.tabs-radio {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  padding: var(--space-1);
+  border-radius: var(--radius-pill);
+  background-color: var(--surface);
+  border: 1px solid var(--line-soft);
+  align-self: flex-start;
+}
+
+.tabs__tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 42px;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-pill);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--slate);
+  cursor: pointer;
+  transition: background-color var(--speed) var(--ease), color var(--speed) var(--ease);
+}
+
+.tabs__tab:hover {
+  color: var(--accent-ink);
+  background-color: var(--tint-soft);
+}
+
+.tabs__count {
+  padding: 0 0.5rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--muted-tint);
+  font-size: var(--text-xs);
+}
+
+.tab-panel {
+  display: none;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+#tab-active:checked ~ .tabs [for="tab-active"],
+#tab-pending:checked ~ .tabs [for="tab-pending"],
+#tab-completed:checked ~ .tabs [for="tab-completed"],
+#tab-cancelled:checked ~ .tabs [for="tab-cancelled"],
+#tab-day:checked ~ .tabs [for="tab-day"],
+#tab-month:checked ~ .tabs [for="tab-month"] {
+  background-color: var(--brand-night);
+  color: var(--on-night);
+}
+
+#tab-active:checked ~ .tabs [for="tab-active"] .tabs__count,
+#tab-pending:checked ~ .tabs [for="tab-pending"] .tabs__count,
+#tab-completed:checked ~ .tabs [for="tab-completed"] .tabs__count,
+#tab-cancelled:checked ~ .tabs [for="tab-cancelled"] .tabs__count {
+  background-color: rgba(255, 255, 255, 0.16);
+}
+
+#tab-active:focus-visible ~ .tabs [for="tab-active"],
+#tab-pending:focus-visible ~ .tabs [for="tab-pending"],
+#tab-completed:focus-visible ~ .tabs [for="tab-completed"],
+#tab-cancelled:focus-visible ~ .tabs [for="tab-cancelled"],
+#tab-day:focus-visible ~ .tabs [for="tab-day"],
+#tab-month:focus-visible ~ .tabs [for="tab-month"] {
+  outline: 3px solid var(--accent-ink);
+  outline-offset: 2px;
+}
+
+#tab-active:checked ~ #panel-active,
+#tab-pending:checked ~ #panel-pending,
+#tab-completed:checked ~ #panel-completed,
+#tab-cancelled:checked ~ #panel-cancelled,
+#tab-day:checked ~ #panel-day,
+#tab-month:checked ~ #panel-month {
+  display: flex;
+}
+
+.table__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}
+
+.settings-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-5);
+  align-items: flex-start;
+}
+
+.settings-grid > .panel {
+  flex: 1 1 26rem;
+}
+
+.manage-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.manage-list li {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.manage-list li:last-child {
+  border-bottom: 0;
+}
+
+.manage-list__info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  line-height: 1.3;
+  font-size: var(--text-sm);
+}
+
+.manage-list__info strong {
+  font-weight: 500;
+  font-size: var(--text-md);
+}
+
+.manage-list__info span {
+  color: var(--slate);
+}
+
+.manage-list__actions {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.danger-zone {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.danger-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--danger-line);
+  border-radius: var(--radius-md);
+  background-color: var(--danger-tint);
+}
+
+.danger-row div {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.35;
+}
+
+.danger-row strong {
+  font-weight: 500;
+}
+
+.danger-row span {
+  font-size: var(--text-sm);
+  color: var(--slate);
+}

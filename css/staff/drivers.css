@@ -1,3 +1,11 @@
+/* Styles used only by staff/drivers.html. */
+
+@media (max-width: 640px) {
+  .topbar .btn {
+    display: none;
+  }
+}
+
 .drivers-page .app__content {
   width: 100%;
   max-width: 100%;

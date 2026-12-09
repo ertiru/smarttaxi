@@ -1,0 +1,22 @@
+/* Styles used only by staff/vehicles.html. */
+
+.entity__title h3 {
+  font-size: var(--text-md);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.entity__photo {
+  display: flex;
+  border-radius: var(--radius-md);
+  background: var(--stage);
+  overflow: hidden;
+}
+
+.entity__photo img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
+  padding: var(--space-3);
+  mix-blend-mode: multiply;
+}
