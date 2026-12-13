@@ -1,0 +1,481 @@
+
+.reserve-page {
+    min-height: 75vh;
+    background: #EBFCFD;
+    padding: 65px 0;
+    font-family: 'Jost', sans-serif;
+}
+
+.booking-section {
+    width: 100%;
+}
+
+.booking-container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 0 auto;
+    display: flex;
+    align-items: stretch;
+    gap: 35px;
+}
+
+.booking-panel {
+    flex: 0 0 400px;
+    background: #FFFFFF;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 70, 100, 0.08);
+}
+
+.booking-heading {
+    margin-bottom: 30px;
+}
+
+.booking-icon {
+    width: 50px;
+    height: 50px;
+    background: #EBFCFD;
+    border-radius: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.booking-icon svg {
+    width: 27px;
+    height: 27px;
+    fill: none;
+    stroke: #50C2FF;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.booking-label,
+.map-label {
+    display: block;
+    color: #50C2FF;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.booking-heading h1 {
+    color: #111820;
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin-bottom: 8px;
+}
+
+.booking-heading p {
+    color: #7B8991;
+    font-size: 14px;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    color: #111820;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #F6FAFB;
+    border: 1px solid #E3EDF0;
+    border-radius: 10px;
+    padding: 0 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-wrapper:focus-within {
+    border-color: #50C2FF;
+    box-shadow: 0 0 0 3px rgba(80, 194, 255, 0.13);
+}
+
+.input-wrapper svg {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: #50C2FF;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.input-wrapper input {
+    width: 100%;
+    min-width: 0;
+    height: 50px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #111820;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.input-wrapper input::placeholder {
+    color: #A5B1B7;
+}
+
+.field-hint {
+    color: #96A3A9;
+    font-size: 12px;
+}
+
+.location-connector {
+    height: 30px;
+    display: flex;
+    align-items: center;
+    padding-left: 24px;
+}
+
+.location-connector span {
+    height: 20px;
+    border-left: 2px dashed #94DAFF;
+}
+
+.booking-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: #EBFCFD;
+    padding: 13px;
+    border-radius: 9px;
+    margin: 25px 0;
+}
+
+.booking-info svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    fill: none;
+    stroke: #50C2FF;
+    stroke-width: 1.8;
+}
+
+.booking-info p {
+    color: #637B86;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.booking-button {
+    width: 100%;
+    min-height: 53px;
+    border: none;
+    border-radius: 10px;
+    background: #50C2FF;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.booking-button:hover {
+    background: #219FDB;
+    transform: translateY(-2px);
+}
+
+.booking-button:focus-visible,
+.login-required-button:focus-visible {
+    outline: 3px solid #111820;
+    outline-offset: 3px;
+}
+
+.booking-button svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.booking-security {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+    color: #9AA9AF;
+    font-size: 12px;
+}
+
+.booking-security svg {
+    width: 15px;
+    height: 15px;
+    fill: none;
+    stroke: #50C2FF;
+    stroke-width: 1.7;
+}
+
+.booking-map {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    background: #FFFFFF;
+    padding: 22px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 70, 100, 0.08);
+}
+
+.map-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.map-header h2 {
+    color: #111820;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.map-status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #667B85;
+    font-size: 12px;
+    background: #EBFCFD;
+    padding: 9px 12px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.map-status span {
+    width: 8px;
+    height: 8px;
+    background: #50C2FF;
+    border-radius: 50%;
+}
+
+.map-frame {
+    flex: 1;
+    min-height: 450px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    border: none;
+}
+
+.map-footer {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 20px 5px 5px;
+}
+
+.map-footer-icon {
+    width: 42px;
+    height: 42px;
+    background: #EBFCFD;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.map-footer-icon svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: #50C2FF;
+    stroke-width: 1.7;
+}
+
+.map-footer h3 {
+    color: #111820;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.map-footer p {
+    color: #89979D;
+    font-size: 12px;
+}
+
+/* Login required */
+
+.login-required {
+    min-height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.login-required-card {
+    width: 100%;
+    max-width: 570px;
+    background: #FFFFFF;
+    padding: 50px 40px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 8px 35px rgba(0, 70, 100, 0.09);
+}
+
+.login-required-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFF0F0;
+    border-radius: 50%;
+}
+
+.login-required-icon svg {
+    width: 30px;
+    height: 30px;
+    fill: none;
+    stroke: #DC4141;
+    stroke-width: 1.7;
+}
+
+.login-required-label {
+    color: #50C2FF;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.login-required-card h1 {
+    color: #D93636;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 15px 0;
+}
+
+.login-required-card p {
+    color: #78868D;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.login-required-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    padding: 0 35px;
+    background: #50C2FF;
+    color: #FFFFFF;
+    border-radius: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.login-required-button:hover {
+    background: #219FDB;
+}
+
+.login-required-bottom {
+    display: block;
+    margin-top: 25px;
+    color: #89979D;
+    font-size: 13px;
+}
+
+.login-required-bottom a {
+    color: #219FDB;
+    font-weight: 600;
+}
+
+@media (max-width: 950px) {
+    .booking-container {
+        flex-direction: column;
+    }
+
+    .booking-panel {
+        flex: auto;
+        width: 100%;
+    }
+
+    .booking-map {
+        width: 100%;
+    }
+
+    .map-frame,
+    .map-frame iframe {
+        min-height: 380px;
+    }
+}
+
+@media (max-width: 550px) {
+    .reserve-page {
+        padding: 35px 0;
+    }
+
+    .booking-container {
+        width: 92%;
+        gap: 22px;
+    }
+
+    .booking-panel {
+        padding: 25px 20px;
+    }
+
+    .booking-heading h1 {
+        font-size: 24px;
+    }
+
+    .booking-map {
+        padding: 15px;
+    }
+
+    .map-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .map-frame,
+    .map-frame iframe {
+        min-height: 320px;
+    }
+
+    .login-required-card {
+        padding: 40px 22px;
+    }
+
+    .login-required-card h1 {
+        font-size: 21px;
+    }
+}
