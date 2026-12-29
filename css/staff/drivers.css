@@ -1,5 +1,89 @@
 /* Styles used only by staff/drivers.html. */
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}
+
+.driver-toolbar {
+  display: grid;
+  grid-template-columns: minmax(220px, 2fr) repeat(3, minmax(150px, 1fr));
+  align-items: end;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-md);
+  background-color: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.driver-toolbar__search {
+  height: 52px;
+}
+
+.driver-toolbar__field {
+  min-width: 0;
+}
+
+.driver-toolbar__field .field__label {
+  margin-bottom: var(--space-1);
+}
+
+.driver-toolbar__field .input {
+  min-height: 52px;
+  font-size: var(--text-sm);
+}
+
+.driver-results {
+  min-height: 1.25rem;
+  margin: calc(var(--space-2) * -1) 0;
+  color: var(--slate);
+  font-size: var(--text-sm);
+}
+
+.driver-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 44px;
+}
+
+.driver-pagination__button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background-color: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+.driver-pagination__button:hover:not(:disabled),
+.driver-pagination__button.is-active {
+  border-color: var(--signal);
+  background-color: var(--signal);
+  color: var(--brand-night);
+}
+
+.driver-pagination__button:focus-visible {
+  outline: none;
+  box-shadow: var(--ring);
+}
+
+.driver-pagination__button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
 @media (max-width: 640px) {
   .topbar .btn {
     display: none;
@@ -172,12 +256,28 @@
 }
 
 @media (max-width: 1100px) {
+  .driver-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .driver-toolbar__search {
+    grid-column: 1 / -1;
+  }
+
   .drivers-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
 @media (max-width: 640px) {
+  .driver-toolbar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .driver-toolbar__search {
+    grid-column: auto;
+  }
+
   .drivers-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-4);
